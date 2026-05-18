@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE KURTI VILLA</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      background-color: #f5f1e8;
+      color: #70193d;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar-custom {
+      background-color: #70193d;
+    }
+
+    .navbar-custom h1,
+    .navbar-custom p {
+      color: #f5f1e8;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    .marquee-box {
+      background-color: #70193d;
+      color: #f5f1e8;
+      padding: 10px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .card {
+      border: none;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: 0.3s;
+      box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      height: 350px;
+      object-fit: cover;
+    }
+
+    .btn-custom {
+      background-color: maroon;
+      color: white;
+      border-radius: 30px;
+      padding: 10px 25px;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #8b2e56;
+    }
+
+    .history-section {
+      background-color: #e9ddcc;
+      padding: 60px 20px;
+    }
+
+    .customize-section {
+      background-color: #70193d;
+      color: white;
+      padding: 50px;
+      border-radius: 20px;
+      display: none;
+    }
+
+    footer {
+      background-color: #70193d;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 50px;
+    }
+
+    .review-box {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-custom p-4">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+      <div>
+        <h1>THE KURTI VILLA</h1>
+        <p>Heaven for kurti lovers✨</p>
+      </div>
+
+      <select class="form-select w-auto" onchange="navigateSection(this.value)">
+        <option>Explore</option>
+        <option value="collections">Collections</option>
+        <option value="history">History</option>
+        <option value="contact">Contact</option>
+        <option value="offers">Offers</option>
+        <option value="customize">Customization</option>
+      </select>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to THE KURTI VILLA</h2>
+    <p class="mt-4 fs-5">
+      You tell us in words..We work for you with threads!
+    </p>
+  </section>
+
+  <div class="marquee-box">
+    <marquee direction="right" scrollamount="8">
+      Umbrella Kurtis ✨ Open Cut Kurtis ✨ Printed Kurtis ✨ Party Wear Kurtis ✨ Cotton Kurtis ✨ Designer Kurtis ✨
+    </marquee>
+  </div>
+
+  <section class="container py-5" id="collections">
+    <h2 class="text-center mb-5">Our Trending Kurti Collections</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/51/42/35/5142354046ba0be338aca8a0d3667b63--anarkali-bridal-salwar-suits.jpg">
+          <div class="card-body text-center">
+            <h4>Umbrella Kurti</h4>
+            <p>₹999</p>
+            <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+            <button class="btn-custom" onclick="orderNow('Umbrella Kurti')">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card">
+          <img src="https://i.pinimg.com/originals/6b/b0/9d/6bb09d03e93e958181554bc97be3528a.jpg">
+          <div class="card-body text-center">
+            <h4>Open Cut Kurti</h4>
+            <p>₹1,499</p>
+            <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+            <button class="btn-custom" onclick="orderNow('Open Cut Kurti')">Order Now</button>
+    
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card">
+          <img src="https://www.joviindia.com/cdn/shop/files/cse1810494_637699063651741452.jpg?v=1716446890&width=720">
+          <div class="card-body text-center">
+            <h4>Anarkali Kurti</h4>
+            <p>₹2,050</p>
+            <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+            <button class="btn-custom" onclick="orderNow('Anarkali Kurti')">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card">
+          <img src="https://images.herzindagi.info/image/2024/Jul/wrap-printed-cotton-kurti.jpg">
+          <div class="card-body text-center">
+            <h4>Printed Cotton Kurti</h4>
+            <p>₹1,299</p>
+            <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+            <button class="btn-custom" onclick="orderNow('Printed Cotton Kurti')">Order Now</button>
+            
+          </div>
+        </div>
+      </div>
+    <div class="col-md-3">
+        <div class="card">
+        <img src="https://www.oldmarigold.com/cdn/shop/files/2J0A1875_110fd3e6-2d3b-4fa6-b5cf-41f34adc751b.jpg?v=1712052093&width=3200">
+        <div class="card-body text-center">
+        <h4>Chikankari Kurti</h4>
+        <p>₹899</p>
+        <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+        <button class="btn-custom" onclick="orderNw('Chikankari Kurti')">Order Now</button>
+        </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card">
+        <img src="https://tattoosboygirl.com/wp-content/uploads/2020/02/party-wear-heavy-kurtis-for-marriage-86.jpg">
+        <div class="card-body text-center">
+        <h4>Designer Kurti</h4>
+        <p>₹1,399</p>
+        <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+        <button class="btn-custom" onclick="orderNow('Designer Kurti')">Order Now</button>
+        </div>
+
+    </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card">
+        <img src="https://www.shions.in/cdn/shop/files/IMG_4337.jpg?v=1751515150&width=1066">
+        <div class="card-body text-center">
+        <h4>Short Kurti</h4>
+        <p>₹599</p>
+        <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+        <button class="btn-custom" onclick="orderNow('Short Kurti')">Order Now</button>     
+     </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card">
+        <img src="https://cdn0.weddingwire.in/article/9162/original/1280/jpg/22619-kurti-designs-for-stitching-subnaaz-kurti-collection-a-dash-of-fun-with-the-bottom-frills-kurti.jpeg">
+        <div class="card-body text-center">
+        <h4>Ruffle Set Kurti</h4>
+        <p>₹899</p>
+        <input 
+  type="text" 
+  class="form-control mb-3" 
+  placeholder="Enter Delivery Address"
+>
+        <button class="btn-custom" onclick="orderNow('Short Kurti')">Order Now</button>
+        
+        </div>
+        </div>
+    </div>
+
+    </div>
+  </section>
+
+  <section class="history-section" id="history">
+    <div class="container text-center">
+      <h2>Our History</h2>
+      <p class="mt-4 fs-5">
+        THE KURTI VILLA is a renowned boutique running successfully with love and trust.
+        We specialize in elegant designer kurtis,and premium quality fabrics.We are specislized in customization of all types of kurtis
+      </p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <h2 class="text-center mb-5">Why we are loved 💖</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="review-box text-center">
+          <h4>Premium Fabrics</h4>
+          <p>Soft and elegant materials with stylish finishing.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="review-box text-center">
+          <h4>Custom Stitching</h4>
+          <p>Personalized fittings designed specially for you.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="review-box text-center">
+          <h4>Affordable Luxury</h4>
+          <p>Designer collections at affordable prices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="text-center my-5">
+    <button class="btn-custom fs-4" onclick="showCustomize()">
+      Customize
+    </button>
+  </div>
+
+  <div class="container customize-section" id="customizeSection">
+    <h2 class="text-center mb-5">Customize Your Dream Kurti ✨</h2>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <label>Kurti Type</label>
+        <select class="form-select">
+          <option>Umbrella Kurti</option>
+          <option>Open Cut Kurti</option>
+          <option>Anarkali Kurti</option>
+          <option>Centre-Slit</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label>Preferred Color</label>
+        <input type="text" class="form-control" placeholder="Enter Color">
+      </div>
+
+      <div class="col-md-6">
+        <label>Print Preference</label>
+        <select class="form-select">
+          <option>Floral</option>
+          <option>Traditional</option>
+          <option>Minimal</option>
+          <option>Plain</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label>Sleeves Preference</label>
+        <select class="form-select">
+          <option>Half Sleeves</option>
+          <option>Full Sleeves</option>
+          <option>Puff Sleeves</option>
+          <option>Sleeveless</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label>Size</label>
+        <select class="form-select">
+          <option>XS</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label>Additional Notes</label>
+        <textarea class="form-control"></textarea>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <button class="btn btn-light px-5 py-3 fs-5" onclick="customOrder()">
+        Customize & Order
+      </button>
+    </div>
+  </div>
+
+  <section class="container py-5">
+    <h2 class="text-center mb-5">Customer Reviews 🌸</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="review-box">
+          <p>“Perfect fitting and beautiful quality!”</p>
+          <h5>– Priyanka</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="review-box">
+          <p>“Loved the customization option!”</p>
+          <h5>– Maha</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="review-box">
+          <p>“Affordable and trendy collections.”</p>
+          <h5>– Diyalini</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>THE KURTI VILLA</h2>
+    <p>Designed specially for girls obsessed with kurtis 💖</p>
+    <p>Contact : Ms.Girishma MSc Fashion Technology</p>
+    <p>Phone : 8124499858</p>
+  </footer>
+
+  <script>
+    function orderNow(item) {
+      alert('Your order for ' + item + ' has been placed successfully!');
+    }
+
+    function showCustomize() {
+      let section = document.getElementById('customizeSection');
+      section.style.display = 'block';
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function customOrder() {
+      alert('Your customized kurti order has been submitted successfully!');
+    }
+
+    function navigateSection(value) {
+      if (value === 'collections') {
+        document.getElementById('collections').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      if (value === 'history') {
+        document.getElementById('history').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      if (value === 'contact') {
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      if (value === 'offers') {
+        alert('🎉 Hurry up, Flat 20% OFF on all customized kurtis!');
+      }
+
+      if (value === 'customize') {
+        showCustomize();
+      }
+    }
+  </script>
+
+</body>
+</html>
